@@ -1,0 +1,13 @@
+{
+  "domain": "energy_prices",
+  "name": "Energy Prices (ENTSO-e Day-Ahead, Imbalance, Contract)",
+  "documentation": "https://github.com/yourname/energy_prices_ha",
+  "issue_tracker": "https://github.com/yourname/energy_prices_ha/issues",
+  "version": "3.0.0",
+  "requirements": [],
+  "codeowners": ["@yourname"],
+  "dependencies": [],
+  "iot_class": "cloud_polling",
+  "loggers": ["energy_prices"],
+  "config_flow": true
+}
